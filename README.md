@@ -12,13 +12,13 @@ This repository contains my Python solutions to Advent of Code puzzles, organize
 
 | Year | Status | Stars |
 |------|--------| ----- |
-| 2026 | In Progress | 2/24 |
+| 2026 | In Progress | 4/24 |
 
 ### Practice
 
 | Year | Status | Stars |
 |------|--------| ----- |
-| 2025 | Practicing | 10/24 |
+| 2025 | Practicing | 14/24 |
 
 ## Repository Structure
 

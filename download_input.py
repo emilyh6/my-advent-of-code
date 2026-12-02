@@ -1,5 +1,6 @@
 
 import os
+import argparse
 from dotenv import load_dotenv
 import requests
 from pathlib import Path
@@ -22,7 +23,6 @@ def download_input(year, day, is_challenge):
 
     response.raise_for_status()
 
-    # Avoid accidentally saving a login/error page
     if "Puzzle inputs differ by user" in response.text:
         raise ValueError("Authentication failed")
 
@@ -41,4 +41,18 @@ def download_input(year, day, is_challenge):
 
 
 if __name__ == "__main__":
-    download_input(2025, 7, False)
+    parser = argparse.ArgumentParser(
+        description="Download Advent of Code puzzle input"
+    )
+
+    parser.add_argument("year", type=int, help="Advent of Code year")
+    parser.add_argument("day", type=int, help="Puzzle day")
+    parser.add_argument(
+        "--practice",
+        action="store_true",
+        help="Save input under the Practices directory"
+    )
+
+    args = parser.parse_args()
+    download_input(args.year, args.day, not args.practice)
+

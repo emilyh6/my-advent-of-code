@@ -12,7 +12,7 @@ This repository contains my Python solutions to Advent of Code puzzles, organize
 
 | Year | Status | Stars |
 |------|--------| ----- |
-| 2026 | In Progress | 16/24 |
+| 2026 | In Progress | 20/24 |
 
 ### Practice
 
